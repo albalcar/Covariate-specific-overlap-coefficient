@@ -18,4 +18,4 @@ The R functions included in this repository require the following packages:
 
 ## License
 
-The license associated with this repository applies only to the code and materials developed by the authors. It does not apply to the *Pima Indians Diabetes* dataset, which is not owned by the authors and remains subject to its original terms of use and distribution.
+The license associated with this repository applies only to the code and materials developed by the authors. It does not apply to the Pima Indians Diabetes dataset, which is not owned by the authors and remains subject to its original terms of use and distribution.
